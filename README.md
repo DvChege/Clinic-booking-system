@@ -121,7 +121,7 @@ WHERE a.patient_id = 1;
 
 ## 👨‍💻 Author
 
-**Bashir Chege**
-Software Development Student – KCA University
+**DvChege**
+
 
 
